@@ -1,4 +1,4 @@
-Version 1.11.0
+Version 1.12.0
 ## Supported features
 * Open one or several PDF documents
 * Visually see all PDF pages side by side
@@ -14,7 +14,7 @@ Version 1.11.0
 * Crop margins (by dragging markers with mouse)
 * Hide margins (by dragging markers with mouse)
 * Resize pages (in % or mm)
-* Generate booklet
+* Generate and split booklet
 * Import images (convert image to PDF)
 * Extract text or image from a page to clipboard
 * Explode into images (add all images in page as new separate pages)
@@ -23,10 +23,12 @@ Version 1.11.0
 * Add margins (with merge pages feature)
 * Paste page as overlay or underlay onto another page
 * Paste as odd or even pages
-* Select pages (all, odd, even, same file, same format, invert, deselect)
+* Select pages (all, odd, even, same file, same format, range, invert, deselect)
 * Edit metadata
 * Save all to a PDF file
 * Export some of the pages to one or more PDF documents
+* Export to png and jpeg images
+* Export to rasterized pdf
 * Undo and redo
 * Print
 * Fullscreen and Zoom fit
