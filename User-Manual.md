@@ -20,7 +20,7 @@ Version 1.12.0
 * Explode into images (add all images in page as new separate pages)
 * Split pages
 * Merge pages (to one sheet)
-* Add margins (with merge pages feature)
+* Add margins (with `Merge Pages` or `Page Size`  dialog)
 * Paste page as overlay or underlay onto another page
 * Paste as odd or even pages
 * Select pages (all, odd, even, same file, same format, range, invert, deselect)
@@ -84,7 +84,8 @@ Version 1.12.0
 * Ctrl + a selects all. Ctrl + shift + a deselects all
 
 **Add margins**
-* Merge pages, set columns and rows to 1, set margin in mm
+* Option 1: With `Merge pages` dialog, set columns and rows to 1, set margin in mm.
+* Option 2: With `Page Size` dialog, select `Fit to pager`, set `Fit mode` to `Crop & Add margins`, increase width or height to add margins.
 
 ## Customization of keyboard shortcuts
 
@@ -103,7 +104,7 @@ Language can be selected in the `Preferences` dialog. (PDF Arranger > 1.9.2)
 * Can be preserved for first opened document except for the following actions
   * Page size (changed), if page has links
     (pages which are destination for outlines or links can have page size changed)
-  * Generate booklet
+  * Generate and split booklet
   * Merge pages
   * Hide margins
   * Paste as Overlay and underlay
