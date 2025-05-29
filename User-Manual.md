@@ -85,7 +85,7 @@ Version 1.12.0
 
 **Add margins**
 * Option 1: With `Merge pages` dialog, set columns and rows to 1, set margin in mm.
-* Option 2: With `Page Size` dialog, select `Fit to pager`, set `Fit mode` to `Crop & Add margins`, increase width or height to add margins.
+* Option 2: With `Page Size` dialog, select `Fit to paper`, set `Fit mode` to `Crop & Add margins`, increase width or height to add margins.
 
 ## Customization of keyboard shortcuts
 
