@@ -1,1 +1,3 @@
 pikepdf depends a lot on random access (seek) to the PDF files, this could create issues if a network file system does not keep a local cache and pulls the data through a network connection on each seek, more detail in this [issue on smart_open](https://github.com/piskvorky/smart_open/issues/622#issuecomment-3269134576).
+
+Google Drive seems to do something incompatible: [#1253](https://github.com/pdfarranger/pdfarranger/issues/1253) [#1265](https://github.com/pdfarranger/pdfarranger/issues/1265)
