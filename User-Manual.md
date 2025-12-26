@@ -42,7 +42,7 @@ Version 1.12.0
 * Open: Opens the files in a new empty instance
 * Import: Append the pages to the end of current instance
 * Drag and drop files from a file manager
-* Copy and paste files from a file manager
+* Copy and paste file paths from a file manager
 
 **Add pages**
 * Drag and drop pages from another instance
