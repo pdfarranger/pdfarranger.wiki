@@ -1,4 +1,4 @@
-Version 1.12.0
+Version 1.13.0
 ## Supported features
 * Open one or several PDF documents
 * Visually see all PDF pages side by side
@@ -30,6 +30,7 @@ Version 1.12.0
 * Export to png and jpeg images
 * Export to rasterized pdf
 * Undo and redo
+* Search of text in PDF
 * Print
 * Fullscreen and Zoom fit
 * Light or dark theme
@@ -62,6 +63,9 @@ Version 1.12.0
 
 **Scroll horizontally**
 * Shift + scroll mouse wheel (when page can’t fit window horizontally)
+
+**Scroll vertically with page row steps**
+* Hold Alt key while scrolling mouse wheel
 
 **Pan view**
 * Click and hold mouse wheel and drag mouse
