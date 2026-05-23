@@ -1,10 +1,11 @@
-Version 1.13.0
+Version 1.14.0
 ## Supported features
 * Open one or several PDF documents
 * Visually see all PDF pages side by side
 * Zoom in/out
 * Reorder PDF pages by drag and drop & copy and paste
 * Reverse order
+* swap odd/even pages
 * Move or copy pages between instances of PDF Arranger
 * Rotate pages (in 90 degree steps)
 * Delete pages
@@ -103,12 +104,14 @@ You can change the default keyboard shortcuts. To do so, set `enable_custom` to 
 
 Language can be selected in the `Preferences` dialog. (PDF Arranger > 1.9.2)
 
-## Preserving of outlines and links
-* Requires pikepdf >= 8.0
-* Can be preserved for first opened document except for the following actions
-  * Page size (changed), if page has links
-    (pages which are destination for outlines or links can have page size changed)
-  * Generate and split booklet
-  * Merge pages
-  * Hide margins
-  * Paste as Overlay and underlay
+## Preserving outlines (bookmarks) and links
+* The preferences dialog includes the option `Preserve document information from the first file opened` (PDF Arranger >= 1.14.0).
+  * When checked, it uses the document properties, including outlines and links, from the first file opened (requires pikepdf >= 8.0).
+  * When unchecked, it merges outlines from all documents.
+
+However, these properties will be lost after the following actions:
+* Changing page size, if the page contains links. (Note: Pages that serve as destinations for outlines or links can still have their size changed.)
+* Generating and splitting booklets.
+* Merging pages.
+* Hiding margins.
+* Pasting as overlay or underlay.
